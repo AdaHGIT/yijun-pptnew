@@ -39,16 +39,17 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            padding: 50px 20px;
-            gap: 70px;
+            padding: 40px 16px;
+            gap: 60px;
         }
 
         .slide {
-            width: 1100px;
-            min-height: 618px;
+            width: 100%;
+            max-width: 1200px;
+            min-height: 680px;
             background: var(--slide-bg);
-            border-radius: 16px;
-            padding: 65px 75px;
+            border-radius: 18px;
+            padding: 70px 80px;
             position: relative;
             box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.02) inset;
             border: 1px solid var(--border);
@@ -65,62 +66,62 @@
         }
         .slide-number {
             position: absolute;
-            top: 32px;
-            right: 45px;
-            font-size: 13px;
+            top: 36px;
+            right: 50px;
+            font-size: 16px;
             color: var(--text-lighter);
-            letter-spacing: 3px;
+            letter-spacing: 4px;
             z-index: 10;
             font-weight: 500;
         }
         .accent-dot {
-            width: 8px;
-            height: 8px;
+            width: 10px;
+            height: 10px;
             background: var(--primary);
             border-radius: 50%;
-            margin-bottom: 20px;
+            margin-bottom: 24px;
             z-index: 10;
             position: relative;
-            box-shadow: 0 0 12px var(--primary-glow);
+            box-shadow: 0 0 14px var(--primary-glow);
         }
         .slide-tag {
-            font-size: 12px;
+            font-size: 15px;
             color: var(--primary);
-            letter-spacing: 4px;
+            letter-spacing: 5px;
             text-transform: uppercase;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
             z-index: 10;
             position: relative;
             font-weight: 600;
         }
         .slide-title {
-            font-size: 34px;
+            font-size: 40px;
             font-weight: 700;
             color: var(--white);
-            margin-bottom: 10px;
-            letter-spacing: 1px;
+            margin-bottom: 12px;
+            letter-spacing: 2px;
             z-index: 10;
             position: relative;
             line-height: 1.3;
         }
         .slide-subtitle {
-            font-size: 16px;
+            font-size: 20px;
             color: var(--primary);
             font-weight: 400;
-            letter-spacing: 3px;
-            margin-bottom: 30px;
+            letter-spacing: 4px;
+            margin-bottom: 36px;
             z-index: 10;
             position: relative;
         }
         .section-label {
             display: inline-block;
-            font-size: 11px;
+            font-size: 14px;
             color: var(--accent);
-            letter-spacing: 3px;
-            padding: 6px 14px;
+            letter-spacing: 4px;
+            padding: 8px 18px;
             border: 1px solid var(--accent-mid);
-            border-radius: 20px;
-            margin-bottom: 18px;
+            border-radius: 24px;
+            margin-bottom: 22px;
             z-index: 10;
             position: relative;
             font-weight: 600;
@@ -135,50 +136,42 @@
                 var(--slide-bg);
         }
         .slide-cover .slide-title {
-            font-size: 48px;
-            letter-spacing: 3px;
-            margin-bottom: 16px;
+            font-size: 56px;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
         }
         .slide-cover .slide-subtitle {
-            font-size: 17px;
-            letter-spacing: 5px;
-            margin-bottom: 40px;
+            font-size: 21px;
+            letter-spacing: 6px;
+            margin-bottom: 48px;
             color: var(--accent);
         }
         .cover-desc {
-            font-size: 15px;
+            font-size: 19px;
             color: var(--text-light);
-            letter-spacing: 1px;
-            z-index: 10;
-            position: relative;
-            line-height: 1.8;
-            max-width: 600px;
-        }
-        .cover-bottom {
-            position: absolute;
-            bottom: 45px;
-            font-size: 12px;
-            color: var(--text-lighter);
             letter-spacing: 2px;
             z-index: 10;
+            position: relative;
+            line-height: 2;
+            max-width: 650px;
         }
 
         /* 目录 */
         .toc-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 14px;
-            margin-top: 10px;
+            gap: 16px;
+            margin-top: 16px;
             z-index: 10;
             position: relative;
         }
         .toc-item {
             display: flex;
             align-items: center;
-            gap: 16px;
+            gap: 20px;
             background: var(--card-bg);
-            padding: 16px 20px;
-            border-radius: 10px;
+            padding: 20px 26px;
+            border-radius: 12px;
             border: 1px solid var(--border);
             transition: all 0.3s ease;
         }
@@ -187,11 +180,11 @@
             background: var(--card-hover);
         }
         .toc-num {
-            font-size: 26px;
+            font-size: 32px;
             font-weight: 700;
             color: var(--primary);
             font-family: 'Georgia', serif;
-            width: 40px;
+            width: 50px;
             text-align: center;
             flex-shrink: 0;
         }
@@ -201,14 +194,14 @@
         }
         .toc-name {
             color: var(--white);
-            font-size: 13px;
+            font-size: 16px;
             font-weight: 600;
             letter-spacing: 1px;
         }
         .toc-desc {
             color: var(--text-lighter);
-            font-size: 10px;
-            margin-top: 4px;
+            font-size: 13px;
+            margin-top: 5px;
             letter-spacing: 0.5px;
         }
 
@@ -216,21 +209,21 @@
         .content-layout {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 35px;
+            gap: 40px;
             z-index: 10;
             position: relative;
-            margin-top: 10px;
+            margin-top: 16px;
         }
         .content-left {
             display: flex;
             flex-direction: column;
-            gap: 14px;
+            gap: 18px;
         }
         .service-card {
             background: var(--card-bg);
             border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 16px 20px;
+            border-radius: 12px;
+            padding: 20px 26px;
             transition: all 0.3s ease;
             position: relative;
             overflow: hidden;
@@ -244,7 +237,7 @@
             position: absolute;
             left: 0;
             top: 0;
-            width: 3px;
+            width: 4px;
             height: 100%;
             background: var(--primary);
             border-radius: 0 3px 3px 0;
@@ -256,65 +249,65 @@
         }
         .service-card-title {
             color: var(--white);
-            font-size: 13px;
+            font-size: 17px;
             font-weight: 600;
             letter-spacing: 1px;
-            margin-bottom: 5px;
+            margin-bottom: 7px;
         }
         .service-card-desc {
             color: var(--text-light);
-            font-size: 11px;
+            font-size: 14px;
             line-height: 1.7;
         }
         .content-right {
             display: flex;
             flex-direction: column;
-            gap: 18px;
+            gap: 22px;
             justify-content: center;
         }
         .value-box {
             background: rgba(74, 208, 0, 0.04);
             border: 1px solid rgba(74, 208, 0, 0.18);
-            border-radius: 12px;
-            padding: 22px 24px;
+            border-radius: 14px;
+            padding: 26px 28px;
         }
         .value-box-label {
-            font-size: 10px;
+            font-size: 13px;
             color: var(--primary);
-            letter-spacing: 3px;
-            margin-bottom: 10px;
+            letter-spacing: 4px;
+            margin-bottom: 12px;
             font-weight: 600;
         }
         .value-box-text {
             color: var(--text);
-            font-size: 12px;
-            line-height: 1.9;
+            font-size: 15px;
+            line-height: 2;
         }
         .deliver-box {
             background: var(--card-bg);
             border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 18px 22px;
+            border-radius: 14px;
+            padding: 22px 26px;
         }
         .deliver-box-label {
-            font-size: 10px;
+            font-size: 13px;
             color: var(--text-lighter);
-            letter-spacing: 3px;
-            margin-bottom: 10px;
+            letter-spacing: 4px;
+            margin-bottom: 12px;
             font-weight: 600;
         }
         .deliver-list {
             display: flex;
             flex-wrap: wrap;
-            gap: 8px;
+            gap: 10px;
         }
         .deliver-tag {
-            font-size: 10px;
+            font-size: 13px;
             color: var(--text-light);
             background: rgba(74, 208, 0, 0.06);
             border: 1px solid rgba(74, 208, 0, 0.18);
-            padding: 5px 12px;
-            border-radius: 16px;
+            padding: 7px 16px;
+            border-radius: 20px;
             letter-spacing: 0.5px;
         }
 
@@ -322,16 +315,16 @@
         .case-grid {
             display: grid;
             grid-template-columns: 1fr 1fr 1fr;
-            gap: 20px;
+            gap: 24px;
             z-index: 10;
             position: relative;
-            margin-top: 10px;
+            margin-top: 16px;
         }
         .case-card {
             background: var(--card-bg);
             border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 28px 24px;
+            border-radius: 14px;
+            padding: 32px 28px;
             transition: all 0.3s ease;
             position: relative;
             overflow: hidden;
@@ -341,61 +334,61 @@
             transform: translateY(-3px);
         }
         .case-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: 10px;
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
             background: rgba(74, 208, 0, 0.08);
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-bottom: 16px;
-            font-size: 18px;
+            margin-bottom: 20px;
+            font-size: 22px;
         }
         .case-num {
             position: absolute;
-            top: 20px;
-            right: 24px;
-            font-size: 48px;
+            top: 24px;
+            right: 28px;
+            font-size: 56px;
             font-weight: 700;
             color: rgba(74, 208, 0, 0.04);
             font-family: 'Georgia', serif;
         }
         .case-title {
             color: var(--primary);
-            font-size: 13px;
+            font-size: 16px;
             font-weight: 600;
             letter-spacing: 1px;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
         }
         .case-text {
             color: var(--text);
-            font-size: 12px;
-            line-height: 1.8;
+            font-size: 14px;
+            line-height: 1.9;
         }
         .case-metric {
             color: var(--accent);
-            font-size: 12px;
+            font-size: 14px;
             font-weight: 600;
-            margin-top: 14px;
-            padding-top: 14px;
+            margin-top: 16px;
+            padding-top: 16px;
             border-top: 1px solid var(--border);
         }
 
         /* 流程页 */
         .flow-row {
             display: flex;
-            gap: 18px;
+            gap: 20px;
             align-items: center;
             z-index: 10;
             position: relative;
-            margin-top: 15px;
+            margin-top: 20px;
         }
         .flow-step {
             flex: 1;
             text-align: center;
             background: var(--card-bg);
-            padding: 30px 16px;
-            border-radius: 12px;
+            padding: 34px 18px;
+            border-radius: 14px;
             border: 1px solid var(--border);
             transition: all 0.3s ease;
             position: relative;
@@ -405,33 +398,33 @@
             background: var(--card-hover);
         }
         .flow-num {
-            width: 42px;
-            height: 42px;
+            width: 50px;
+            height: 50px;
             border-radius: 50%;
             background: linear-gradient(135deg, #4AD000, #3ab000);
             color: #000;
             font-weight: 700;
-            font-size: 17px;
+            font-size: 20px;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin: 0 auto 12px;
+            margin: 0 auto 14px;
         }
         .flow-title {
             color: var(--white);
-            font-size: 13px;
+            font-size: 16px;
             font-weight: 600;
             letter-spacing: 1px;
-            margin-bottom: 5px;
+            margin-bottom: 7px;
         }
         .flow-desc {
             color: var(--text-lighter);
-            font-size: 10px;
-            line-height: 1.6;
+            font-size: 13px;
+            line-height: 1.7;
         }
         .flow-arrow {
             color: var(--primary);
-            font-size: 20px;
+            font-size: 26px;
             flex-shrink: 0;
             font-weight: 300;
         }
@@ -446,71 +439,107 @@
             right: -20px;
             top: 50%;
             transform: translateY(-50%);
-            width: 500px;
-            height: 500px;
+            width: 520px;
+            height: 520px;
             opacity: 0.30;
         }
         .illust-toc {
             right: -40px;
             bottom: -50px;
-            width: 380px;
-            height: 380px;
+            width: 400px;
+            height: 400px;
             opacity: 0.22;
         }
         .illust-module-right {
             right: 25px;
             top: 50%;
             transform: translateY(-50%);
-            width: 270px;
-            height: 270px;
+            width: 290px;
+            height: 290px;
             opacity: 0.38;
         }
         .illust-cases {
             right: -25px;
             top: -25px;
-            width: 330px;
-            height: 330px;
+            width: 350px;
+            height: 350px;
             opacity: 0.18;
         }
         .illust-flow-bg {
             left: 50%;
             top: 50%;
             transform: translate(-50%, -50%);
-            width: 900px;
-            height: 400px;
+            width: 950px;
+            height: 420px;
             opacity: 0.07;
-        }
-        .illust-about {
-            left: -35px;
-            bottom: -45px;
-            width: 360px;
-            height: 360px;
-            opacity: 0.20;
         }
         .illust-end-bg {
             right: -40px;
             bottom: -50px;
-            width: 420px;
-            height: 420px;
+            width: 440px;
+            height: 440px;
             opacity: 0.16;
         }
 
-        @media print {
-            body {
-                background: white;
-                padding: 0;
-                gap: 0;
-            }
+        /* 响应式 */
+        @media (max-width: 1300px) {
             .slide {
-                box-shadow: none;
-                border: 1px solid #ccc;
-                border-radius: 0;
-                page-break-after: always;
-                width: 100%;
+                max-width: 96%;
+                padding: 50px 40px;
+                min-height: auto;
             }
-            .slide:hover {
-                transform: none;
-                box-shadow: none;
+            .slide-title {
+                font-size: 32px;
+            }
+            .slide-cover .slide-title {
+                font-size: 44px;
+            }
+            .content-layout {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .case-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .flow-row {
+                flex-wrap: wrap;
+            }
+            .flow-arrow {
+                display: none;
+            }
+            .flow-step {
+                min-width: 30%;
+            }
+        }
+        @media (max-width: 768px) {
+            .slide {
+                padding: 30px 20px;
+                border-radius: 10px;
+            }
+            .slide-title {
+                font-size: 26px;
+            }
+            .slide-cover .slide-title {
+                font-size: 32px;
+            }
+            .slide-subtitle {
+                font-size: 16px;
+                letter-spacing: 2px;
+            }
+            .toc-grid {
+                grid-template-columns: 1fr;
+            }
+            .case-grid {
+                grid-template-columns: 1fr;
+            }
+            .content-layout {
+                grid-template-columns: 1fr;
+            }
+            .flow-row {
+                flex-direction: column;
+            }
+            .flow-arrow {
+                display: none;
             }
         }
     </style>
@@ -519,7 +548,7 @@
 
     <!-- ============ 封面 ============ -->
     <div class="slide slide-cover">
-        <svg class="illust illust-cover-main" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+        <svg class="illust illust-cover-main" viewBox="0 0 520 520" xmlns="http://www.w3.org/2000/svg">
             <defs>
                 <radialGradient id="coverGlow1" cx="50%" cy="40%">
                     <stop offset="0%" stop-color="#4AD000" stop-opacity="0.22"/>
@@ -530,55 +559,32 @@
                     <stop offset="100%" stop-color="#FF8100" stop-opacity="0"/>
                 </radialGradient>
             </defs>
-            <circle cx="250" cy="200" r="220" fill="url(#coverGlow1)"/>
-            <circle cx="260" cy="240" r="180" fill="url(#coverGlow2)"/>
-            <circle cx="250" cy="220" r="160" fill="none" stroke="#4AD000" stroke-width="0.7" opacity="0.28"/>
-            <circle cx="250" cy="220" r="110" fill="none" stroke="#4AD000" stroke-width="0.9" opacity="0.22"/>
-            <circle cx="250" cy="220" r="65" fill="none" stroke="#4AD000" stroke-width="1.2" opacity="0.30"/>
-            <circle cx="250" cy="220" r="28" fill="none" stroke="#FF8100" stroke-width="1.6" opacity="0.45"/>
-            <circle cx="250" cy="220" r="6" fill="#4AD000" opacity="0.7"/>
-            <line x1="250" y1="15" x2="250" y2="130" stroke="#4AD000" stroke-width="0.5" opacity="0.18"/>
-            <line x1="250" y1="310" x2="250" y2="485" stroke="#4AD000" stroke-width="0.5" opacity="0.18"/>
-            <line x1="15" y1="220" x2="130" y2="220" stroke="#4AD000" stroke-width="0.5" opacity="0.18"/>
-            <line x1="370" y1="220" x2="485" y2="220" stroke="#4AD000" stroke-width="0.5" opacity="0.18"/>
-            <circle cx="180" cy="100" r="3" fill="#FF8100" opacity="0.5"/>
-            <circle cx="340" cy="140" r="2.5" fill="#FF8100" opacity="0.4"/>
-            <circle cx="350" cy="300" r="2" fill="#FF8100" opacity="0.35"/>
-            <circle cx="160" cy="340" r="2.5" fill="#FF8100" opacity="0.4"/>
+            <circle cx="260" cy="210" r="230" fill="url(#coverGlow1)"/>
+            <circle cx="270" cy="250" r="190" fill="url(#coverGlow2)"/>
+            <circle cx="260" cy="230" r="170" fill="none" stroke="#4AD000" stroke-width="0.7" opacity="0.28"/>
+            <circle cx="260" cy="230" r="115" fill="none" stroke="#4AD000" stroke-width="0.9" opacity="0.22"/>
+            <circle cx="260" cy="230" r="68" fill="none" stroke="#4AD000" stroke-width="1.2" opacity="0.30"/>
+            <circle cx="260" cy="230" r="30" fill="none" stroke="#FF8100" stroke-width="1.6" opacity="0.45"/>
+            <circle cx="260" cy="230" r="7" fill="#4AD000" opacity="0.7"/>
         </svg>
-        <div class="slide-tag" style="margin-bottom:20px;color:#4AD000;">YIJUN MANAGEMENT CONSULTING</div>
+        <div class="slide-tag" style="margin-bottom:24px;color:#4AD000;">YIJUN MANAGEMENT CONSULTING</div>
         <div class="slide-title">奕均企业管理咨询</div>
         <div class="cover-desc">从战略到执行，从组织到技术<br>让管理真正成为企业的竞争力</div>
-        <div class="cover-bottom">www.yijunculture.com&nbsp;&nbsp;|&nbsp;&nbsp;您的企业成长伙伴</div>
     </div>
 
     <!-- ============ 目录 ============ -->
     <div class="slide">
-        <svg class="illust illust-toc" viewBox="0 0 380 380" xmlns="http://www.w3.org/2000/svg">
+        <svg class="illust illust-toc" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
             <defs>
                 <radialGradient id="tocGlow1" cx="50%" cy="50%">
                     <stop offset="0%" stop-color="#4AD000" stop-opacity="0.12"/>
                     <stop offset="100%" stop-color="#4AD000" stop-opacity="0"/>
                 </radialGradient>
             </defs>
-            <circle cx="190" cy="190" r="170" fill="url(#tocGlow1)"/>
-            <circle cx="190" cy="190" r="95" fill="none" stroke="#4AD000" stroke-width="0.6" opacity="0.28"/>
-            <circle cx="190" cy="190" r="55" fill="none" stroke="#4AD000" stroke-width="0.8" opacity="0.35"/>
-            <circle cx="190" cy="190" r="4" fill="#4AD000" opacity="0.6"/>
-            <circle cx="190" cy="48" r="5" fill="#FF8100" opacity="0.5"/>
-            <circle cx="315" cy="132" r="5" fill="#4AD000" opacity="0.4"/>
-            <circle cx="315" cy="248" r="5" fill="#4AD000" opacity="0.4"/>
-            <circle cx="190" cy="332" r="5" fill="#FF8100" opacity="0.5"/>
-            <circle cx="65" cy="248" r="5" fill="#4AD000" opacity="0.4"/>
-            <circle cx="65" cy="132" r="5" fill="#4AD000" opacity="0.4"/>
-            <g stroke="#4AD000" stroke-width="0.4" opacity="0.18">
-                <line x1="190" y1="53" x2="310" y2="130"/>
-                <line x1="310" y1="137" x2="310" y2="243"/>
-                <line x1="310" y1="248" x2="195" y2="327"/>
-                <line x1="185" y1="327" x2="70" y2="248"/>
-                <line x1="65" y1="243" x2="65" y2="137"/>
-                <line x1="70" y1="132" x2="185" y2="53"/>
-            </g>
+            <circle cx="200" cy="200" r="180" fill="url(#tocGlow1)"/>
+            <circle cx="200" cy="200" r="100" fill="none" stroke="#4AD000" stroke-width="0.6" opacity="0.28"/>
+            <circle cx="200" cy="200" r="58" fill="none" stroke="#4AD000" stroke-width="0.8" opacity="0.35"/>
+            <circle cx="200" cy="200" r="5" fill="#4AD000" opacity="0.6"/>
         </svg>
         <div class="slide-number">01</div>
         <div class="accent-dot"></div>
@@ -590,28 +596,22 @@
             <div class="toc-item"><div class="toc-num">03</div><div class="toc-info"><div class="toc-name">流程优化与效能提升</div><div class="toc-desc">流程是企业的效率基建，不是管理装饰</div></div></div>
             <div class="toc-item"><div class="toc-num">04</div><div class="toc-info"><div class="toc-name">商业模式重构与轻资产转型</div><div class="toc-desc">重新审视价值创造的方式，重构增长逻辑</div></div></div>
             <div class="toc-item"><div class="toc-num">05</div><div class="toc-info"><div class="toc-name">To B 与 To C 业务转型</div><div class="toc-desc">打破客户边界，重塑增长曲线</div></div></div>
-            <div class="toc-item"><div class="toc-info"><div class="toc-num">06</div><div class="toc-name">AI与业务深度融合</div><div class="toc-desc">不是技术升级，是生产力重构</div></div></div>
-            <div class="toc-item" style="grid-column:1/-1;max-width:400px;justify-self:center;"><div class="toc-num">07</div><div class="toc-info"><div class="toc-name">IP型一人公司陪跑</div><div class="toc-desc">一个人的商业闭环，需要系统级的架构能力</div></div></div>
+            <div class="toc-item"><div class="toc-num">06</div><div class="toc-info"><div class="toc-name">AI与业务深度融合</div><div class="toc-desc">不是技术升级，是生产力重构</div></div></div>
+            <div class="toc-item" style="grid-column:1/-1;max-width:450px;justify-self:center;"><div class="toc-num">07</div><div class="toc-info"><div class="toc-name">IP型一人公司陪跑</div><div class="toc-desc">一个人的商业闭环，需要系统级的架构能力</div></div></div>
         </div>
     </div>
 
     <!-- ============ 模块一 ============ -->
     <div class="slide">
-        <svg class="illust illust-module-right" viewBox="0 0 270 270" xmlns="http://www.w3.org/2000/svg">
+        <svg class="illust illust-module-right" viewBox="0 0 290 290" xmlns="http://www.w3.org/2000/svg">
             <defs>
                 <linearGradient id="ag1" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop offset="0%" stop-color="#4AD000" stop-opacity="0.45"/>
                     <stop offset="100%" stop-color="#4AD000" stop-opacity="0.04"/>
                 </linearGradient>
             </defs>
-            <polygon points="135,12 210,100 168,100 168,250 102,250 102,100 60,100" fill="none" stroke="#4AD000" stroke-width="1.8" opacity="0.65"/>
-            <polygon points="135,38 185,95 155,95 155,230 115,230 115,95 85,95" fill="url(#ag1)" opacity="0.28"/>
-            <line x1="18" y1="28" x2="252" y2="242" stroke="#4AD000" stroke-width="0.4" stroke-dasharray="5,8" opacity="0.2"/>
-            <line x1="28" y1="14" x2="242" y2="14" stroke="#FF8100" stroke-width="0.4" stroke-dasharray="3,7" opacity="0.2"/>
-            <circle cx="135" cy="12" r="4" fill="#4AD000" opacity="0.75"/>
-            <circle cx="60" cy="100" r="2.5" fill="#FF8100" opacity="0.4"/>
-            <circle cx="210" cy="100" r="2.5" fill="#FF8100" opacity="0.4"/>
-            <circle cx="135" cy="250" r="2.5" fill="#FF8100" opacity="0.35"/>
+            <polygon points="145,15 225,108 180,108 180,268 110,268 110,108 65,108" fill="none" stroke="#4AD000" stroke-width="2" opacity="0.65"/>
+            <polygon points="145,42 198,102 166,102 166,246 124,246 124,102 92,102" fill="url(#ag1)" opacity="0.28"/>
         </svg>
         <div class="slide-number">02</div>
         <div class="section-label">模块一</div>
@@ -651,29 +651,21 @@
 
     <!-- ============ 模块二 ============ -->
     <div class="slide">
-        <svg class="illust illust-module-right" viewBox="0 0 270 270" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="135" cy="135" r="36" fill="none" stroke="#4AD000" stroke-width="2" opacity="0.75"/>
-            <circle cx="135" cy="135" r="10" fill="#4AD000" opacity="0.65"/>
-            <circle cx="135" cy="32" r="17" fill="none" stroke="#4AD000" stroke-width="1.3" opacity="0.55"/>
-            <circle cx="135" cy="32" r="5" fill="#FF8100" opacity="0.5"/>
-            <circle cx="225" cy="85" r="17" fill="none" stroke="#4AD000" stroke-width="1.3" opacity="0.5"/>
-            <circle cx="225" cy="85" r="5" fill="#4AD000" opacity="0.4"/>
-            <circle cx="225" cy="185" r="17" fill="none" stroke="#4AD000" stroke-width="1.3" opacity="0.5"/>
-            <circle cx="225" cy="185" r="5" fill="#4AD000" opacity="0.4"/>
-            <circle cx="135" cy="238" r="17" fill="none" stroke="#4AD000" stroke-width="1.3" opacity="0.55"/>
-            <circle cx="135" cy="238" r="5" fill="#FF8100" opacity="0.5"/>
-            <circle cx="45" cy="185" r="17" fill="none" stroke="#4AD000" stroke-width="1.3" opacity="0.5"/>
-            <circle cx="45" cy="185" r="5" fill="#4AD000" opacity="0.4"/>
-            <circle cx="45" cy="85" r="17" fill="none" stroke="#4AD000" stroke-width="1.3" opacity="0.5"/>
-            <circle cx="45" cy="85" r="5" fill="#4AD000" opacity="0.4"/>
-            <g stroke="#4AD000" stroke-width="0.6" opacity="0.28">
-                <line x1="135" y1="99" x2="135" y2="49"/>
-                <line x1="160" y1="108" x2="208" y2="88"/>
-                <line x1="160" y1="162" x2="208" y2="180"/>
-                <line x1="135" y1="171" x2="135" y2="221"/>
-                <line x1="110" y1="162" x2="62" y2="180"/>
-                <line x1="110" y1="108" x2="62" y2="88"/>
-            </g>
+        <svg class="illust illust-module-right" viewBox="0 0 290 290" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="145" cy="145" r="38" fill="none" stroke="#4AD000" stroke-width="2.2" opacity="0.75"/>
+            <circle cx="145" cy="145" r="11" fill="#4AD000" opacity="0.65"/>
+            <circle cx="145" cy="35" r="18" fill="none" stroke="#4AD000" stroke-width="1.4" opacity="0.55"/>
+            <circle cx="145" cy="35" r="6" fill="#FF8100" opacity="0.5"/>
+            <circle cx="242" cy="92" r="18" fill="none" stroke="#4AD000" stroke-width="1.4" opacity="0.5"/>
+            <circle cx="242" cy="92" r="6" fill="#4AD000" opacity="0.4"/>
+            <circle cx="242" cy="198" r="18" fill="none" stroke="#4AD000" stroke-width="1.4" opacity="0.5"/>
+            <circle cx="242" cy="198" r="6" fill="#4AD000" opacity="0.4"/>
+            <circle cx="145" cy="255" r="18" fill="none" stroke="#4AD000" stroke-width="1.4" opacity="0.55"/>
+            <circle cx="145" cy="255" r="6" fill="#FF8100" opacity="0.5"/>
+            <circle cx="48" cy="198" r="18" fill="none" stroke="#4AD000" stroke-width="1.4" opacity="0.5"/>
+            <circle cx="48" cy="198" r="6" fill="#4AD000" opacity="0.4"/>
+            <circle cx="48" cy="92" r="18" fill="none" stroke="#4AD000" stroke-width="1.4" opacity="0.5"/>
+            <circle cx="48" cy="92" r="6" fill="#4AD000" opacity="0.4"/>
         </svg>
         <div class="slide-number">03</div>
         <div class="section-label">模块二</div>
@@ -713,22 +705,12 @@
 
     <!-- ============ 模块三 ============ -->
     <div class="slide">
-        <svg class="illust illust-module-right" viewBox="0 0 270 270" xmlns="http://www.w3.org/2000/svg">
-            <rect x="8" y="48" width="58" height="42" rx="8" fill="none" stroke="#4AD000" stroke-width="1.3" opacity="0.55"/>
-            <rect x="102" y="16" width="58" height="42" rx="8" fill="none" stroke="#4AD000" stroke-width="1.3" opacity="0.55"/>
-            <rect x="198" y="80" width="58" height="42" rx="8" fill="none" stroke="#4AD000" stroke-width="1.8" opacity="0.75"/>
-            <rect x="102" y="168" width="58" height="42" rx="8" fill="none" stroke="#4AD000" stroke-width="1.3" opacity="0.45"/>
-            <rect x="198" y="200" width="58" height="42" rx="8" fill="none" stroke="#4AD000" stroke-width="1" opacity="0.35"/>
-            <g stroke="#FF8100" stroke-width="0.7" opacity="0.38">
-                <line x1="66" y1="69" x2="97" y2="54"/>
-                <polygon points="97,49 105,57 94,58" fill="#FF8100" opacity="0.5"/>
-                <line x1="160" y1="54" x2="193" y2="80"/>
-                <polygon points="188,85 198,78 196,87" fill="#FF8100" opacity="0.5"/>
-                <line x1="228" y1="122" x2="210" y2="163"/>
-                <polygon points="205,170 208,159 215,165" fill="#FF8100" opacity="0.4"/>
-            </g>
-            <path d="M250,18 Q265,30 258,52" fill="none" stroke="#4AD000" stroke-width="1" opacity="0.38"/>
-            <line x1="252" y1="28" x2="252" y2="50" stroke="#4AD000" stroke-width="1.5" opacity="0.55"/>
+        <svg class="illust illust-module-right" viewBox="0 0 290 290" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="52" width="62" height="46" rx="9" fill="none" stroke="#4AD000" stroke-width="1.4" opacity="0.55"/>
+            <rect x="110" y="18" width="62" height="46" rx="9" fill="none" stroke="#4AD000" stroke-width="1.4" opacity="0.55"/>
+            <rect x="212" y="86" width="62" height="46" rx="9" fill="none" stroke="#4AD000" stroke-width="2" opacity="0.75"/>
+            <rect x="110" y="180" width="62" height="46" rx="9" fill="none" stroke="#4AD000" stroke-width="1.4" opacity="0.45"/>
+            <rect x="212" y="216" width="62" height="46" rx="9" fill="none" stroke="#4AD000" stroke-width="1.1" opacity="0.35"/>
         </svg>
         <div class="slide-number">04</div>
         <div class="section-label">模块三</div>
@@ -768,22 +750,20 @@
 
     <!-- ============ 模块四 ============ -->
     <div class="slide">
-        <svg class="illust illust-module-right" viewBox="0 0 270 270" xmlns="http://www.w3.org/2000/svg">
+        <svg class="illust illust-module-right" viewBox="0 0 290 290" xmlns="http://www.w3.org/2000/svg">
             <g opacity="0.5">
-                <rect x="15" y="15" width="70" height="70" rx="6" fill="none" stroke="#4AD000" stroke-width="1"/>
-                <rect x="100" y="15" width="70" height="70" rx="6" fill="none" stroke="#4AD000" stroke-width="1"/>
-                <rect x="185" y="15" width="70" height="70" rx="6" fill="none" stroke="#4AD000" stroke-width="1.8"/>
-                <rect x="15" y="100" width="70" height="70" rx="6" fill="none" stroke="#4AD000" stroke-width="1"/>
-                <rect x="100" y="100" width="70" height="70" rx="6" fill="rgba(74,208,0,0.06)" stroke="#4AD000" stroke-width="1.4"/>
-                <rect x="185" y="100" width="70" height="70" rx="6" fill="none" stroke="#4AD000" stroke-width="1"/>
-                <rect x="15" y="185" width="70" height="70" rx="6" fill="none" stroke="#4AD000" stroke-width="1"/>
-                <rect x="100" y="185" width="70" height="70" rx="6" fill="none" stroke="#4AD000" stroke-width="1"/>
-                <rect x="185" y="185" width="70" height="70" rx="6" fill="none" stroke="#4AD000" stroke-width="1"/>
-                <circle cx="135" cy="135" r="13" fill="none" stroke="#FF8100" stroke-width="1.6" opacity="0.65"/>
-                <circle cx="135" cy="135" r="3.5" fill="#FF8100" opacity="0.75"/>
+                <rect x="18" y="18" width="75" height="75" rx="7" fill="none" stroke="#4AD000" stroke-width="1.1"/>
+                <rect x="108" y="18" width="75" height="75" rx="7" fill="none" stroke="#4AD000" stroke-width="1.1"/>
+                <rect x="198" y="18" width="75" height="75" rx="7" fill="none" stroke="#4AD000" stroke-width="1.9"/>
+                <rect x="18" y="108" width="75" height="75" rx="7" fill="none" stroke="#4AD000" stroke-width="1.1"/>
+                <rect x="108" y="108" width="75" height="75" rx="7" fill="rgba(74,208,0,0.06)" stroke="#4AD000" stroke-width="1.5"/>
+                <rect x="198" y="108" width="75" height="75" rx="7" fill="none" stroke="#4AD000" stroke-width="1.1"/>
+                <rect x="18" y="198" width="75" height="75" rx="7" fill="none" stroke="#4AD000" stroke-width="1.1"/>
+                <rect x="108" y="198" width="75" height="75" rx="7" fill="none" stroke="#4AD000" stroke-width="1.1"/>
+                <rect x="198" y="198" width="75" height="75" rx="7" fill="none" stroke="#4AD000" stroke-width="1.1"/>
+                <circle cx="145" cy="145" r="14" fill="none" stroke="#FF8100" stroke-width="1.8" opacity="0.65"/>
+                <circle cx="145" cy="145" r="4" fill="#FF8100" opacity="0.75"/>
             </g>
-            <line x1="230" y1="220" x2="230" y2="40" stroke="#4AD000" stroke-width="1.6" opacity="0.55"/>
-            <polygon points="230,34 222,50 238,50" fill="#4AD000" opacity="0.55"/>
         </svg>
         <div class="slide-number">05</div>
         <div class="section-label">模块四</div>
@@ -823,19 +803,11 @@
 
     <!-- ============ 模块五 ============ -->
     <div class="slide">
-        <svg class="illust illust-module-right" viewBox="0 0 270 270" xmlns="http://www.w3.org/2000/svg">
-            <rect x="15" y="25" width="65" height="65" rx="8" fill="none" stroke="#4AD000" stroke-width="1.8" opacity="0.7"/>
-            <text x="47" y="65" text-anchor="middle" fill="#4AD000" font-size="22" font-weight="700" opacity="0.8">B</text>
-            <circle cx="215" cy="195" r="35" fill="none" stroke="#FF8100" stroke-width="1.8" opacity="0.65"/>
-            <text x="215" y="204" text-anchor="middle" fill="#FF8100" font-size="20" font-weight="700" opacity="0.75">C</text>
-            <path d="M85,57 Q145,57 165,105" fill="none" stroke="#4AD000" stroke-width="1.3" opacity="0.5"/>
-            <polygon points="163,112 169,102 159,103" fill="#4AD000" opacity="0.5"/>
-            <path d="M195,155 Q145,145 85,115" fill="none" stroke="#FF8100" stroke-width="1.1" opacity="0.4"/>
-            <polygon points="78,113 86,108 84,118" fill="#FF8100" opacity="0.4"/>
-            <circle cx="130" cy="60" r="3.5" fill="#4AD000" opacity="0.55"/>
-            <circle cx="125" cy="150" r="3.5" fill="#FF8100" opacity="0.5"/>
-            <line x1="8" y1="8" x2="262" y2="262" stroke="#4AD000" stroke-width="0.3" stroke-dasharray="5,10" opacity="0.13"/>
-            <line x1="262" y1="8" x2="8" y2="262" stroke="#FF8100" stroke-width="0.3" stroke-dasharray="5,10" opacity="0.13"/>
+        <svg class="illust illust-module-right" viewBox="0 0 290 290" xmlns="http://www.w3.org/2000/svg">
+            <rect x="18" y="28" width="70" height="70" rx="9" fill="none" stroke="#4AD000" stroke-width="2" opacity="0.7"/>
+            <text x="53" y="72" text-anchor="middle" fill="#4AD000" font-size="26" font-weight="700" opacity="0.8">B</text>
+            <circle cx="230" cy="210" r="38" fill="none" stroke="#FF8100" stroke-width="2" opacity="0.65"/>
+            <text x="230" y="220" text-anchor="middle" fill="#FF8100" font-size="24" font-weight="700" opacity="0.75">C</text>
         </svg>
         <div class="slide-number">06</div>
         <div class="section-label">模块五</div>
@@ -875,26 +847,12 @@
 
     <!-- ============ 模块六 ============ -->
     <div class="slide">
-        <svg class="illust illust-module-right" viewBox="0 0 270 270" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="135" cy="135" r="58" fill="none" stroke="#4AD000" stroke-width="1.3" opacity="0.55"/>
-            <circle cx="135" cy="135" r="32" fill="none" stroke="#4AD000" stroke-width="1" opacity="0.45"/>
-            <circle cx="135" cy="135" r="6" fill="#4AD000" opacity="0.8"/>
-            <circle cx="135" cy="54" r="5" fill="#FF8100" opacity="0.55"/>
-            <circle cx="205" cy="92" r="5" fill="#4AD000" opacity="0.45"/>
-            <circle cx="205" cy="178" r="5" fill="#4AD000" opacity="0.45"/>
-            <circle cx="135" cy="216" r="5" fill="#FF8100" opacity="0.55"/>
-            <circle cx="65" cy="178" r="5" fill="#4AD000" opacity="0.45"/>
-            <circle cx="65" cy="92" r="5" fill="#4AD000" opacity="0.45"/>
-            <g stroke="#4AD000" stroke-width="0.6" opacity="0.3">
-                <line x1="135" y1="103" x2="135" y2="59"/>
-                <line x1="168" y1="115" x2="200" y2="95"/>
-                <line x1="168" y1="155" x2="200" y2="173"/>
-                <line x1="135" y1="167" x2="135" y2="211"/>
-                <line x1="102" y1="155" x2="70" y2="173"/>
-                <line x1="102" y1="115" x2="70" y2="95"/>
-            </g>
-            <circle cx="135" cy="135" r="82" fill="none" stroke="#4AD000" stroke-width="0.5" stroke-dasharray="3,8" opacity="0.22"/>
-            <circle cx="135" cy="135" r="105" fill="none" stroke="#FF8100" stroke-width="0.4" stroke-dasharray="2,10" opacity="0.15"/>
+        <svg class="illust illust-module-right" viewBox="0 0 290 290" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="145" cy="145" r="62" fill="none" stroke="#4AD000" stroke-width="1.4" opacity="0.55"/>
+            <circle cx="145" cy="145" r="35" fill="none" stroke="#4AD000" stroke-width="1.1" opacity="0.45"/>
+            <circle cx="145" cy="145" r="7" fill="#4AD000" opacity="0.8"/>
+            <circle cx="145" cy="145" r="88" fill="none" stroke="#4AD000" stroke-width="0.5" stroke-dasharray="4,9" opacity="0.22"/>
+            <circle cx="145" cy="145" r="115" fill="none" stroke="#FF8100" stroke-width="0.4" stroke-dasharray="3,12" opacity="0.15"/>
         </svg>
         <div class="slide-number">07</div>
         <div class="section-label">模块六</div>
@@ -934,28 +892,12 @@
 
     <!-- ============ 模块七 ============ -->
     <div class="slide">
-        <svg class="illust illust-module-right" viewBox="0 0 270 270" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="135" cy="135" r="19" fill="none" stroke="#4AD000" stroke-width="2.2" opacity="0.8"/>
-            <circle cx="135" cy="135" r="6" fill="#4AD000" opacity="0.85"/>
-            <circle cx="135" cy="135" r="52" fill="none" stroke="#4AD000" stroke-width="0.8" stroke-dasharray="5,5" opacity="0.4"/>
-            <circle cx="135" cy="135" r="90" fill="none" stroke="#4AD000" stroke-width="0.6" stroke-dasharray="4,8" opacity="0.28"/>
-            <circle cx="135" cy="135" r="125" fill="none" stroke="#FF8100" stroke-width="0.4" stroke-dasharray="3,10" opacity="0.18"/>
-            <circle cx="135" cy="18" r="5" fill="#FF8100" opacity="0.5"/>
-            <circle cx="210" cy="58" r="5" fill="#4AD000" opacity="0.42"/>
-            <circle cx="232" cy="148" r="5" fill="#4AD000" opacity="0.42"/>
-            <circle cx="190" cy="228" r="5" fill="#4AD000" opacity="0.42"/>
-            <circle cx="80" cy="228" r="5" fill="#4AD000" opacity="0.42"/>
-            <circle cx="38" cy="148" r="5" fill="#4AD000" opacity="0.42"/>
-            <circle cx="60" cy="53" r="5" fill="#4AD000" opacity="0.42"/>
-            <g stroke="#4AD000" stroke-width="0.5" opacity="0.22">
-                <line x1="135" y1="116" x2="135" y2="23"/>
-                <line x1="154" y1="123" x2="206" y2="61"/>
-                <line x1="158" y1="146" x2="227" y2="146"/>
-                <line x1="150" y1="168" x2="186" y2="224"/>
-                <line x1="120" y1="168" x2="84" y2="224"/>
-                <line x1="112" y1="146" x2="43" y2="146"/>
-                <line x1="116" y1="123" x2="64" y2="56"/>
-            </g>
+        <svg class="illust illust-module-right" viewBox="0 0 290 290" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="145" cy="145" r="20" fill="none" stroke="#4AD000" stroke-width="2.4" opacity="0.8"/>
+            <circle cx="145" cy="145" r="7" fill="#4AD000" opacity="0.85"/>
+            <circle cx="145" cy="145" r="56" fill="none" stroke="#4AD000" stroke-width="0.9" stroke-dasharray="6,6" opacity="0.4"/>
+            <circle cx="145" cy="145" r="96" fill="none" stroke="#4AD000" stroke-width="0.6" stroke-dasharray="5,9" opacity="0.28"/>
+            <circle cx="145" cy="145" r="135" fill="none" stroke="#FF8100" stroke-width="0.4" stroke-dasharray="4,12" opacity="0.18"/>
         </svg>
         <div class="slide-number">08</div>
         <div class="section-label">模块七</div>
@@ -995,15 +937,9 @@
 
     <!-- ============ 案例页 ============ -->
     <div class="slide">
-        <svg class="illust illust-cases" viewBox="0 0 330 330" xmlns="http://www.w3.org/2000/svg">
-            <polyline points="25,280 80,235 135,258 190,175 245,190 295,100" fill="none" stroke="#4AD000" stroke-width="2.2" opacity="0.55"/>
-            <circle cx="295" cy="100" r="5" fill="#4AD000" opacity="0.75"/>
-            <rect x="50" y="195" width="24" height="85" rx="4" fill="rgba(74,208,0,0.08)" opacity="0.4"/>
-            <rect x="88" y="150" width="24" height="130" rx="4" fill="rgba(74,208,0,0.12)" opacity="0.5"/>
-            <rect x="126" y="110" width="24" height="170" rx="4" fill="rgba(74,208,0,0.16)" opacity="0.55"/>
-            <rect x="164" y="70" width="24" height="210" rx="4" fill="rgba(255,129,0,0.12)" opacity="0.5"/>
-            <line x1="22" y1="280" x2="310" y2="280" stroke="#4AD000" stroke-width="0.4" opacity="0.18"/>
-            <circle cx="250" cy="60" r="3" fill="#FF8100" opacity="0.45"/>
+        <svg class="illust illust-cases" viewBox="0 0 350 350" xmlns="http://www.w3.org/2000/svg">
+            <polyline points="30,300 88,250 148,275 205,185 265,202 315,105" fill="none" stroke="#4AD000" stroke-width="2.4" opacity="0.55"/>
+            <circle cx="315" cy="105" r="6" fill="#4AD000" opacity="0.75"/>
         </svg>
         <div class="slide-number">09</div>
         <div class="section-label">案例精选</div>
@@ -1036,12 +972,12 @@
 
     <!-- ============ 流程页 ============ -->
     <div class="slide">
-        <svg class="illust illust-flow-bg" viewBox="0 0 900 400" xmlns="http://www.w3.org/2000/svg">
-            <line x1="40" y1="200" x2="860" y2="200" stroke="#4AD000" stroke-width="0.3" opacity="0.12"/>
-            <line x1="40" y1="330" x2="860" y2="330" stroke="#FF8100" stroke-width="0.3" opacity="0.1"/>
-            <circle cx="200" cy="200" r="150" fill="none" stroke="#4AD000" stroke-width="0.3" opacity="0.08"/>
-            <circle cx="460" cy="330" r="150" fill="none" stroke="#FF8100" stroke-width="0.3" opacity="0.07"/>
-            <circle cx="720" cy="200" r="150" fill="none" stroke="#4AD000" stroke-width="0.3" opacity="0.08"/>
+        <svg class="illust illust-flow-bg" viewBox="0 0 950 420" xmlns="http://www.w3.org/2000/svg">
+            <line x1="40" y1="210" x2="910" y2="210" stroke="#4AD000" stroke-width="0.3" opacity="0.12"/>
+            <line x1="40" y1="350" x2="910" y2="350" stroke="#FF8100" stroke-width="0.3" opacity="0.1"/>
+            <circle cx="220" cy="210" r="160" fill="none" stroke="#4AD000" stroke-width="0.3" opacity="0.08"/>
+            <circle cx="490" cy="350" r="160" fill="none" stroke="#FF8100" stroke-width="0.3" opacity="0.07"/>
+            <circle cx="760" cy="210" r="160" fill="none" stroke="#4AD000" stroke-width="0.3" opacity="0.08"/>
         </svg>
         <div class="slide-number">10</div>
         <div class="section-label">合作流程</div>
@@ -1082,30 +1018,22 @@
 
     <!-- ============ 结束页 ============ -->
     <div class="slide slide-cover" style="background: radial-gradient(ellipse at 50% 45%, rgba(74,208,0,0.05) 0%, transparent 55%),radial-gradient(ellipse at 45% 55%, rgba(255,129,0,0.03) 0%, transparent 50%),var(--slide-bg);">
-        <svg class="illust illust-end-bg" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+        <svg class="illust illust-end-bg" viewBox="0 0 440 440" xmlns="http://www.w3.org/2000/svg">
             <defs>
                 <radialGradient id="endGlow" cx="50%" cy="45%">
                     <stop offset="0%" stop-color="#4AD000" stop-opacity="0.15"/>
                     <stop offset="100%" stop-color="#4AD000" stop-opacity="0"/>
                 </radialGradient>
             </defs>
-            <circle cx="210" cy="190" r="200" fill="url(#endGlow)"/>
-            <circle cx="210" cy="190" r="130" fill="none" stroke="#4AD000" stroke-width="0.7" opacity="0.25"/>
-            <circle cx="210" cy="190" r="80" fill="none" stroke="#4AD000" stroke-width="1" opacity="0.30"/>
-            <circle cx="210" cy="190" r="35" fill="none" stroke="#FF8100" stroke-width="1.4" opacity="0.40"/>
-            <circle cx="210" cy="190" r="5" fill="#4AD000" opacity="0.65"/>
-            <line x1="210" y1="10" x2="210" y2="110" stroke="#4AD000" stroke-width="0.5" opacity="0.16"/>
-            <line x1="210" y1="270" x2="210" y2="410" stroke="#4AD000" stroke-width="0.5" opacity="0.16"/>
-            <line x1="10" y1="190" x2="110" y2="190" stroke="#4AD000" stroke-width="0.5" opacity="0.16"/>
-            <line x1="310" y1="190" x2="410" y2="190" stroke="#4AD000" stroke-width="0.5" opacity="0.16"/>
-            <circle cx="150" cy="80" r="2.5" fill="#FF8100" opacity="0.4"/>
-            <circle cx="290" cy="120" r="2" fill="#FF8100" opacity="0.35"/>
-            <circle cx="300" cy="280" r="2.5" fill="#FF8100" opacity="0.4"/>
+            <circle cx="220" cy="200" r="210" fill="url(#endGlow)"/>
+            <circle cx="220" cy="200" r="140" fill="none" stroke="#4AD000" stroke-width="0.7" opacity="0.25"/>
+            <circle cx="220" cy="200" r="85" fill="none" stroke="#4AD000" stroke-width="1" opacity="0.30"/>
+            <circle cx="220" cy="200" r="38" fill="none" stroke="#FF8100" stroke-width="1.4" opacity="0.40"/>
+            <circle cx="220" cy="200" r="6" fill="#4AD000" opacity="0.65"/>
         </svg>
-        <div class="slide-title" style="font-size:42px;">让管理真正成为</div>
-        <div class="slide-title" style="font-size:42px;color:#4AD000;">企业的竞争力</div>
-        <div class="cover-desc" style="margin-top:20px;">从战略到执行，从组织到技术<br>奕均企业管理咨询，与您同行</div>
-        <div class="cover-bottom">www.yijunculture.com</div>
+        <div class="slide-title" style="font-size:50px;">让管理真正成为</div>
+        <div class="slide-title" style="font-size:50px;color:#4AD000;">企业的竞争力</div>
+        <div class="cover-desc" style="margin-top:28px;">从战略到执行，从组织到技术<br>奕均企业管理咨询，与您同行</div>
     </div>
 
 </body>
